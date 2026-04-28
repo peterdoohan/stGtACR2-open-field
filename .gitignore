@@ -1,0 +1,5 @@
+/data
+/results
+**/jobs
+**/models
+**/__pycache__
